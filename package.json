@@ -1,0 +1,38 @@
+{
+  "name": "fakellm",
+  "version": "0.1.0",
+  "description": "A fake LLM server for tests: Anthropic and OpenAI endpoints, streaming, tool calls, and failures on demand. No API key, no cost.",
+  "type": "module",
+  "bin": {
+    "fakellm": "bin/fakellm.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "llm",
+    "mock-server",
+    "testing",
+    "anthropic",
+    "openai",
+    "claude",
+    "streaming",
+    "sse",
+    "tool-calling",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/fakellm.git"
+  }
+}

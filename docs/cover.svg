@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 424" width="1200" height="424" role="img" aria-label="fakellm: A fake LLM server for tests: no key, no cost">
+<clipPath id="c"><rect width="1200" height="424" rx="14"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="1200" height="424" fill="#15181B"/>
+<rect width="1200" height="196" fill="#6FCFB0"/>
+<text x="48" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="76" font-weight="700" letter-spacing="-3" fill="#15181B">fakellm</text>
+<text x="51" y="156" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="29" fill="#15181B">A fake LLM server for tests: no key, no cost</text>
+<text x="1152" y="52" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#15181B">Building AI apps</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="19" fill="#B9C0C6">
+<text x="48" y="246" xml:space="preserve"><tspan fill="#6FCFB0">$</tspan><tspan fill="#fff"> npx github:cacawaca/fakellm rules.json</tspan></text>
+<text x="48" y="273" xml:space="preserve">fakellm is listening on http://127.0.0.1:8787</text>
+<text x="48" y="300" xml:space="preserve">429 /v1/messages "I want a refund" -&gt; first try fails</text>
+<text x="48" y="327" xml:space="preserve">200 /v1/messages "I want a refund" -&gt; refund</text>
+<text x="48" y="354" xml:space="preserve">200 /v1/messages (tool result) -&gt; after the tool</text>
+<text x="48" y="381" xml:space="preserve">400 /v1/messages "Where is my parcel?" -&gt; fakellm: no rule matches this request (model "claude-…</text>
+</g>
+</g>
+</svg>
